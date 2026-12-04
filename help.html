@@ -84,7 +84,7 @@
       <a class="btn" href="downloads/MontroAIHelp-Mac-Intel.dmg" download>Mac (Intel)</a>
     </div>
     <p class="note">Not sure which Mac you have? Click the Apple logo, then About This Mac, and look at “Chip”. If your computer asks whether to open a program from the internet, choose Open (Mac) or Run (Windows).</p>
-    <p class="note"><b>Mac only:</b> the first time, your Mac asks you to allow “Accessibility” for MontroAI-Help. Click <b>Configure</b>, switch it on, and come back. You only do this once. Our helper can walk you through it on the phone: 832-526-0617. Windows computers do not need this.</p>
+    <p class="note"><b>Mac only:</b> the first time, your Mac asks you to allow “Accessibility” for MontroAI-Help. Click <b>Configure</b>, switch it on, and come back. You only do this once. Our helper can walk you through it on the phone: 832-895-7613. Windows computers do not need this.</p>
   </section>
 
   <section class="step" aria-labelledby="s2">
@@ -146,10 +146,10 @@
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         send.disabled = false; send.textContent = "Ask for help";
-        if (x.ok) { show(good, "Sent.", " A helper will connect soon. Keep the MontroAI Help window open. When a box asks you to Accept, click Accept. You can also call 832-526-0617."); f.reset(); return; }
+        if (x.ok) { show(good, "Sent.", " A helper will connect soon. Keep the MontroAI Help window open. When a box asks you to Accept, click Accept. You can also call 832-895-7613."); f.reset(); return; }
         show(bad, "Not sent.", " " + ((x.j && x.j.message) || "Something went wrong.") + " What you typed is still here.");
       })
-      .catch(function () { send.disabled = false; send.textContent = "Ask for help"; show(bad, "Not sent.", " Check your internet, then try again. What you typed is still here. Or call 832-526-0617."); });
+      .catch(function () { send.disabled = false; send.textContent = "Ask for help"; show(bad, "Not sent.", " Check your internet, then try again. What you typed is still here. Or call 832-895-7613."); });
   });
 })();
 </script>
